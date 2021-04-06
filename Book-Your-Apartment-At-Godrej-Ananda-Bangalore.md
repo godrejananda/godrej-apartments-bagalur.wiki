@@ -1,0 +1,3 @@
+## Godrej Properties Bangalore
+
+[Godrej Ananda Bangalore](https://www.godrejanand.org.in/location.html) is  a newfangled residential release from Godrej Properties organizations situated in hushed, inexperienced suburbs of Aerospace Park, Bagalur Road street, north bangalore. This township gives aptly zoned residential devices designed carefully making quality usage of to be had area to create commodious and fashionable abodes. 
